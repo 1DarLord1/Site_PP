@@ -26,7 +26,7 @@ document.addEventListener("DOMContentLoaded", () => {
       dnMin: 50,
       dnMax: 300,
       pnMax: 16,
-      image: "images/Задвижка клиновая фланцевая 30с41нж.jpg",
+      image: "images/30c41nj.jpg",
       matchReason:
         "DN 100 и PN 16 входят в рабочий диапазон серии. Рекомендуется для трубопроводов воды, пара и неагрессивных сред."
     },
@@ -40,7 +40,7 @@ document.addEventListener("DOMContentLoaded", () => {
       dnMin: 80,
       dnMax: 250,
       pnMax: 25,
-      image: "images/Задвижка стальная с невыдвижным шпинделем 30с64нж.jpg",
+      image: "images/30c64nj.jpg",
       matchReason:
         "запас по давлению до PN 25. Компактная строительная высота для ограниченных монтажных зон."
     },
@@ -54,7 +54,7 @@ document.addEventListener("DOMContentLoaded", () => {
       dnMin: 50,
       dnMax: 300,
       pnMax: 10,
-      image: "images/Задвижка шиберная ножевая ДУ 100.jpg",
+      image: "images/DU100.jpg",
       matchReason:
         "Подходит для сред с механическими примесями, шлама и сточных вод при соответствующем давлении."
     },
@@ -68,7 +68,7 @@ document.addEventListener("DOMContentLoaded", () => {
       dnMin: 150,
       dnMax: 300,
       pnMax: 40,
-      image: "images/Задвижка клиновая под приварку 30с941нж.jpg",
+      image: "images/30c941nj.jpg",
       matchReason:
         "Рассчитана на повышенные давления до PN 40 и магистральные линии с дистанционным управлением."
     },
@@ -96,7 +96,7 @@ document.addEventListener("DOMContentLoaded", () => {
       dnMin: 50,
       dnMax: 200,
       pnMax: 25,
-      image: "images/Кран шаровой стальной фланцевый 11с67п.jpg",
+      image: "images/11c67p.jpg",
       matchReason:
         "Обеспечивает быстрое перекрытие потока поворотом рукоятки на 90° с малым гидравлическим сопротивлением."
     },
@@ -110,7 +110,7 @@ document.addEventListener("DOMContentLoaded", () => {
       dnMin: 15,
       dnMax: 100,
       pnMax: 40,
-      image: "images/Кран шаровой нержавеющий муфтовый 11нж01п.jpg",
+      image: "images/11nj01p.jpg",
       matchReason:
         "Коррозионностойкое исполнение для агрессивных сред и повышенного давления до PN 40."
     },
@@ -124,7 +124,7 @@ document.addEventListener("DOMContentLoaded", () => {
       dnMin: 15,
       dnMax: 80,
       pnMax: 16,
-      image: "images/Кран шаровой латунный полнопроходной 11б27п1.jpg",
+      image: "images/11b27p1.jpg",
       matchReason:
         "Компактный полнопроходной кран для систем водоснабжения и отопления до PN 16."
     },
@@ -138,7 +138,7 @@ document.addEventListener("DOMContentLoaded", () => {
       dnMin: 40,
       dnMax: 300,
       pnMax: 16,
-      image: "images/Затвор дисковый поворотный 32ч926р.jpg",
+      image: "images/32ch926r.jpg",
       matchReason:
         "Лёгкий и компактный поворотный затвор для перекрытия и частичного регулирования потока."
     },
@@ -152,7 +152,7 @@ document.addEventListener("DOMContentLoaded", () => {
       dnMin: 50,
       dnMax: 300,
       pnMax: 40,
-      image: "images/Задвижка стальная 30с64нж DN 100.jpg",
+      image: "images/n30c64nj.jpg",
       matchReason:
         "Автоматически защищает трубопровод и насосы от обратного потока при давлении до PN 40."
     }

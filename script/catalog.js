@@ -13,7 +13,7 @@ document.addEventListener("DOMContentLoaded", () => {
       dnMax: 300,
       dnText: "DN 50–300",
       pnText: "PN 16 (1,6 МПа)",
-      image: "images/Задвижка клиновая фланцевая 30с41нж.jpg"
+      image: "images/30c41nj.jpg"
     },
     {
       id: "30s64nzh-nonrising",
@@ -26,7 +26,7 @@ document.addEventListener("DOMContentLoaded", () => {
       dnMax: 250,
       dnText: "DN 80–250",
       pnText: "PN 25 (2,5 МПа)",
-      image: "images/Задвижка стальная с невыдвижным шпинделем 30с64нж.jpg"
+      image: "images/30c64nj.jpg"
     },
     {
       id: "knife-gate-dn100",
@@ -39,7 +39,7 @@ document.addEventListener("DOMContentLoaded", () => {
       dnMax: 100,
       dnText: "DN 100",
       pnText: "PN 10 (1,0 МПа)",
-      image: "images/Задвижка шиберная ножевая ДУ 100.jpg"
+      image: "images/DU100.jpg"
     },
     {
       id: "30s941nzh",
@@ -52,7 +52,7 @@ document.addEventListener("DOMContentLoaded", () => {
       dnMax: 300,
       dnText: "DN 150–300",
       pnText: "PN 40 (4,0 МПа)",
-      image: "images/Задвижка клиновая под приварку 30с941нж.jpg"
+      image: "images/30c941nj.jpg"
     },
     {
       id: "30ch6br",
@@ -78,7 +78,7 @@ document.addEventListener("DOMContentLoaded", () => {
       dnMax: 200,
       dnText: "DN 50–200",
       pnText: "PN 25 (2,5 МПа)",
-      image: "images/Кран шаровой стальной фланцевый 11с67п.jpg"
+      image: "images/11c67p.jpg"
     },
     {
       id: "ball-valve-11nzh01p",
@@ -91,7 +91,7 @@ document.addEventListener("DOMContentLoaded", () => {
       dnMax: 100,
       dnText: "DN 15–100",
       pnText: "PN 40 (4,0 МПа)",
-      image: "images/Кран шаровой нержавеющий муфтовый 11нж01п.jpg"
+      image: "images/11nj01p.jpg"
     },
     {
       id: "ball-valve-11b27p",
@@ -104,7 +104,7 @@ document.addEventListener("DOMContentLoaded", () => {
       dnMax: 80,
       dnText: "DN 15–80",
       pnText: "PN 16 (1,6 МПа)",
-      image: "images/Кран шаровой латунный полнопроходной 11б27п1.jpg"
+      image: "images/11b27p1.jpg"
     },
     {
       id: "butterfly-32ch926r",
@@ -117,7 +117,7 @@ document.addEventListener("DOMContentLoaded", () => {
       dnMax: 300,
       dnText: "DN 40–300",
       pnText: "PN 16 (1,6 МПа)",
-      image: "images/Затвор дисковый поворотный межфланцевый 32ч926р.jpg"
+      image: "images/32ch926r.jpg"
     },
     {
       id: "check-valve-19s47nzh",
@@ -130,7 +130,7 @@ document.addEventListener("DOMContentLoaded", () => {
       dnMax: 300,
       dnText: "DN 50–300",
       pnText: "PN 40 (4,0 МПа)",
-      image: "images/Задвижка стальная 30с64нж DN 100.jpg"
+      image: "images/n30c64nj.jpg"
     }
   ];
 
