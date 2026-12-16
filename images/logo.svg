@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="180" viewBox="0 0 660 180">
+  <title>АрмаТех — логотип</title>
+  <g transform="translate(18 18)">
+    <path d="M8 70H164V114H8Z" fill="#292B2B" />
+    <path d="M0 64H22V120H0Z M150 64H172V120H150Z" fill="#C46A3B" />
+    <path d="M34 70L72 8H100L138 70H114L86 28L58 70Z" fill="#292B2B" />
+    <path d="M58 70L86 28L114 70H58Z" fill="#C46A3B" />
+    <circle cx="86" cy="92" r="36" fill="#292B2B" stroke="#C46A3B" stroke-width="7" />
+    <circle cx="86" cy="92" r="15" fill="none" stroke="#F7F6F2" stroke-width="6" />
+    <g fill="#F7F6F2">
+      <circle cx="86" cy="65" r="4.5" /><circle cx="105" cy="73" r="4.5" />
+      <circle cx="113" cy="92" r="4.5" /><circle cx="105" cy="111" r="4.5" />
+      <circle cx="86" cy="119" r="4.5" /><circle cx="67" cy="111" r="4.5" />
+      <circle cx="59" cy="92" r="4.5" /><circle cx="67" cy="73" r="4.5" />
+    </g>
+  </g>
+  <text x="218" y="118" font-family="Inter, Arial, sans-serif" font-size="80" font-weight="700" letter-spacing="-1">
+    <tspan fill="#292B2B">Арма</tspan><tspan fill="#C46A3B">Т</tspan><tspan fill="#292B2B">ех</tspan>
+  </text>
+</svg>
