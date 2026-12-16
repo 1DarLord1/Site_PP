@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>АрмаТех — Сравнение характеристик</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style/styles.css" />
+</head>
+<body>
+  <!-- Шапка сайта -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="header-logo" aria-label="АрмаТех — на главную">
+        <img src="images/logo.svg" alt="АрмаТех" />
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="catalog.html" class="nav-link">Каталог</a>
+        <a href="calculator.html" class="nav-link">Калькулятор</a>
+        <a href="reference.html" class="nav-link">Справочник</a>
+        <a href="comparison.html" class="nav-link is-active">Сравнение</a>
+      </nav>
+
+      <button
+        type="button"
+        class="btn btn-header"
+        id="openAuthModalBtn"
+        aria-haspopup="dialog"
+        aria-controls="authModal"
+      >
+        Регистрация / вход
+      </button>
+    </div>
+  </header>
+
+  <main id="top" class="compare-page">
+    <div class="container">
+      <div class="compare-page-head">
+        <div>
+          <h1 class="compare-page-title">Сравнение характеристик</h1>
+          <p class="compare-page-subtitle">
+            Сопоставление технических параметров выбранных деталей арматуры
+          </p>
+        </div>
+
+        <div class="compare-header-actions">
+          <button type="button" class="btn btn-secondary compare-clear-btn" id="clearCompareBtn">
+            Очистить список
+          </button>
+          <button type="button" class="btn btn-primary compare-add-btn" id="openAddProductBtn">
+            + Добавить деталь
+          </button>
+        </div>
+      </div>
+
+      <div id="comparisonWorkspace"></div>
+    </div>
+  </main>
+
+  <!-- Модальное окно выбора детали для добавления в сравнение -->
+  <div
+    class="modal-backdrop"
+    id="addCompareModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="addCompareModalTitle"
+    hidden
+  >
+    <div class="modal-card compare-picker-modal">
+      <div class="compare-picker-head">
+        <div>
+          <h2 class="auth-title" id="addCompareModalTitle">Добавить деталь</h2>
+          <p class="auth-subtitle">Выберите позицию из каталога для сопоставления</p>
+        </div>
+        <button
+          type="button"
+          class="compare-close-btn"
+          id="closeAddCompareModalBtn"
+          aria-label="Закрыть окно выбора детали"
+        >
+          ×
+        </button>
+      </div>
+
+      <hr class="auth-divider" />
+
+      <div class="compare-picker-list" id="comparePickerList"></div>
+    </div>
+  </div>
+
+  <!-- Подвал сайта -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="index.html" class="footer-logo" aria-label="АрмаТех — на главную">
+        <img src="images/logo.svg" alt="АрмаТех" />
+      </a>
+
+      <div class="footer-legal">
+        <a href="#license">Лицензионное соглашение</a>
+        <a href="#privacy">Политика конфиденциальности</a>
+      </div>
+
+      <div class="footer-contacts">
+        <div class="footer-contacts-title">Контакты</div>
+        <a href="mailto:dimonpopov2006@yandex.ru">dimonpopov2006@yandex.ru</a>
+        <a href="tel:81234567890">8 123 456 78-90</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Модальное окно авторизации / регистрации -->
+  <div
+    class="modal-backdrop"
+    id="authModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="authModalTitle"
+    hidden
+  >
+    <div class="modal-card">
+      <div class="auth-tabs" role="tablist" aria-label="Режим доступа">
+        <button
+          type="button"
+          class="auth-tab"
+          id="tabLogin"
+          role="tab"
+          aria-selected="false"
+          data-mode="login"
+        >
+          Вход
+        </button>
+        <button
+          type="button"
+          class="auth-tab is-active"
+          id="tabRegister"
+          role="tab"
+          aria-selected="true"
+          data-mode="register"
+        >
+          Регистрация
+        </button>
+      </div>
+
+      <div class="auth-header">
+        <h2 class="auth-title" id="authModalTitle">Регистрация</h2>
+        <p class="auth-subtitle" id="authModalSubtitle">
+          Создайте аккаунт для сохранения расчётов и списков
+        </p>
+      </div>
+
+      <hr class="auth-divider" />
+
+      <form class="auth-form" id="authForm" novalidate>
+        <div class="form-feedback" id="authFeedback" role="status" aria-live="polite" hidden></div>
+
+        <div class="form-group" id="nameGroup">
+          <label for="authName" class="form-label">Имя</label>
+          <input
+            type="text"
+            id="authName"
+            name="name"
+            class="form-input"
+            placeholder="Введите ваше имя"
+            autocomplete="name"
+          />
+          <span class="form-error" id="authNameError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="authEmail" class="form-label">E-mail</label>
+          <input
+            type="email"
+            id="authEmail"
+            name="email"
+            class="form-input"
+            placeholder="Введите ваш e-mail"
+            autocomplete="email"
+          />
+          <span class="form-error" id="authEmailError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="authPassword" class="form-label">Пароль</label>
+          <div class="input-password-wrap">
+            <input
+              type="password"
+              id="authPassword"
+              name="password"
+              class="form-input has-toggle"
+              placeholder="Введите ваш пароль"
+              autocomplete="new-password"
+            />
+            <button
+              type="button"
+              class="toggle-password-btn"
+              data-target="authPassword"
+              aria-label="Показать или скрыть пароль"
+              aria-pressed="false"
+            >
+              <svg
+                class="eye-icon"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z" />
+                <circle cx="12" cy="12" r="3" />
+              </svg>
+            </button>
+          </div>
+          <span class="form-error" id="authPasswordError"></span>
+        </div>
+
+        <div class="form-group" id="confirmPasswordGroup">
+          <label for="authConfirmPassword" class="form-label">
+            Подтверждение пароля
+          </label>
+          <div class="input-password-wrap">
+            <input
+              type="password"
+              id="authConfirmPassword"
+              name="confirmPassword"
+              class="form-input has-toggle"
+              placeholder="Введите ваш пароль"
+              autocomplete="new-password"
+            />
+            <button
+              type="button"
+              class="toggle-password-btn"
+              data-target="authConfirmPassword"
+              aria-label="Показать или скрыть подтверждение пароля"
+              aria-pressed="false"
+            >
+              <svg
+                class="eye-icon"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z" />
+                <circle cx="12" cy="12" r="3" />
+              </svg>
+            </button>
+          </div>
+          <span class="form-error" id="authConfirmPasswordError"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-submit" id="authSubmitBtn">
+          Зарегистрироваться
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script/script.js"></script>
+  <script src="script/comparison.js"></script>
+</body>
+</html>
